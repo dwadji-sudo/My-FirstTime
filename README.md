@@ -1,6 +1,6 @@
 # My-FirstTime Training
-**Halo, ini adalah repositori pertama saya. Semoga sukses**
--Menelusuri
--Membaca
--Menerapkan
--Sukses
+**Halo, ini adalah repositori pertama saya. Gass!!**
+-  Menelusuri
+- Membaca
+- Menerapkan
+- Sukses
