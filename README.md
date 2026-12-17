@@ -4,4 +4,5 @@
 - Membaca
 - Menerapkan
 - Sukses
-**Aku manmbahkan teks ini**
+- 
+**Aku manambahkan teks ini**
